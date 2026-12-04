@@ -3,12 +3,12 @@ entries:
   monapp:
   - apiVersion: v2
     appVersion: "1.27"
-    created: "2026-12-04T16:14:51.897210357+01:00"
+    created: "2026-12-04T16:40:56.543241801+01:00"
     description: Mon premier chart
     digest: 8a8bb779f4c0842700004d17518b1d60c30bb749cd1c967a3872771c8452f35c
     name: monapp
     type: application
     urls:
-    - https://yabinami.github.io/heml-monapp/monapp-0.1.0.tgz
+    - https://yabinami.github.io/heml-monapp/heml-monapp/monapp-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-04T16:14:51.896915197+01:00"
+generated: "2026-12-04T16:40:56.542704206+01:00"
