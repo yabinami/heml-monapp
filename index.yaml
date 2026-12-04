@@ -9,6 +9,6 @@ entries:
     name: monapp
     type: application
     urls:
-    - https://github.com/yabinami/heml-monapp.git/monapp-0.1.0.tgz
+    - https://yabinami.github.io/heml-monapp/monapp-0.1.0.tgz
     version: 0.1.0
 generated: "2026-12-04T16:14:51.896915197+01:00"
